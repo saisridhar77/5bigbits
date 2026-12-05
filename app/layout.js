@@ -6,7 +6,7 @@ const serif = Instrument_Serif({ subsets: ["latin"], variable: "--font-serif", w
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", weight: ["400", "600"] });
 
 export const metadata = {
-  title: "5bigbits | Web design, writing and video from BITS Goa",
+  title: "5BigBits",
   description: "5bigbits is a freelance studio from BITS Goa. Web design, content writing and video editing for small businesses and startups.",
 };
 
